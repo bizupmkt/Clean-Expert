@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-bg: #0F1115;
+  --color-brand-card: #1A1D24;
+  --color-brand-accent: #38BDF8;
+  --color-brand-border: #2D333E;
+  --color-brand-text-secondary: #94A3B8;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-brand-card border border-brand-border rounded-3xl shadow-2xl;
+  }
+}
